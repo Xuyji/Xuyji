@@ -67,7 +67,7 @@ Python · scikit-learn · statsmodels · pandas · SQL
 |---|---|---|
 | [Streaming Pipeline](https://github.com/Xuyji/Streaming-Pipeline) | Turns generated music-play events into trending charts, daily play counts and listening sessions, handling duplicate and late events. On one 4-CPU machine it kept up with 4,000 events per second (the highest rate tried), and lost nothing when Spark was killed ([benchmark](https://github.com/Xuyji/Streaming-Pipeline/blob/main/docs/benchmark.md)) | Java 17, Kafka, Spark, Flink, Cassandra |
 | [KeyFront](https://github.com/Xuyji/KeyFront) | License server that releases media keys only to trusted devices. Profiling led to a fix that raised throughput about 1.65× on one machine ([write-up](https://github.com/Xuyji/KeyFront/blob/main/PERFORMANCE.md)) | Java 21, SQL (H2), JFR |
-| [Catalog Services](https://github.com/Xuyji/Catalog-Services) | APIs that serve the pipeline's charts and track metadata, plus a function that validates catalog files | Java 17, Spring Boot, Dropwizard, Cassandra, AWS Lambda |
+| [Catalog Services](https://github.com/Xuyji/Catalog-Services) | Validates music catalog files and imports them into Cassandra, 5.2 times faster after profiling, plus APIs that serve charts and track metadata | Java 17, Spring Boot, Dropwizard, Cassandra, AWS Lambda |
 
 Class notebooks are in [Coursework](https://github.com/Xuyji/Coursework). A good one to start with is
 [how commodity prices reach grocery shelves](https://github.com/Xuyji/Coursework/blob/main/Projects/Final_project.ipynb).
